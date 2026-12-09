@@ -320,6 +320,10 @@ articles = [
 }
 ]
 
+# 合并新增 5 篇 SEO 长文（约 7000 字/篇）
+from new_articles import new_articles
+articles += new_articles
+
 TPL = """<!DOCTYPE html>
 <html lang="zh-CN">
 <head>

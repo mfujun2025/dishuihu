@@ -320,15 +320,17 @@ articles = [
 }
 ]
 
-# 合并四批共 20 篇 SEO 长文（约 5000-6500 字/篇）
+# 合并五批共 25 篇 SEO 长文（约 5000-6500 字/篇）
 from new_articles import new_articles
 from new_articles_2 import new_articles_2
 from new_articles_3 import new_articles_3
 from new_articles_4 import new_articles_4
+from new_articles_5 import new_articles_5
 articles += new_articles
 articles += new_articles_2
 articles += new_articles_3
 articles += new_articles_4
+articles += new_articles_5
 
 TPL = """<!DOCTYPE html>
 <html lang="zh-CN">
